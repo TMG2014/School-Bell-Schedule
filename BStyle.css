@@ -1,0 +1,141 @@
+body{
+background:#0b0b0b;
+font-family:Arial;
+color:white;
+text-align:center;
+}
+
+.title{
+font-size:50px;
+margin-top:20px;
+text-shadow:0 0 20px cyan;
+}
+
+.clock{
+font-size:70px;
+margin:20px;
+text-shadow:0 0 25px lime;
+}
+
+.addButton{
+width:60px;
+height:60px;
+border-radius:50%;
+font-size:30px;
+background:cyan;
+border:none;
+cursor:pointer;
+box-shadow:0 0 20px cyan;
+margin:auto;
+}
+
+.schedule{
+margin-top:30px;
+width:500px;
+margin:auto;
+}
+
+.bell{
+background:#111;
+padding:15px;
+margin:10px;
+border-radius:12px;
+display:flex;
+justify-content:space-between;
+font-size:22px;
+cursor:pointer;
+box-shadow:0 0 10px #333;
+}
+
+.bell:hover{
+box-shadow:0 0 15px cyan;
+}
+
+.current{
+background:#0f2d5e;
+box-shadow:0 0 20px #008cff;
+}
+
+.ringing{
+background:#0f3d0f;
+box-shadow:0 0 25px lime;
+}
+
+/* POPUP */
+.popup{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+display:none;
+align-items:center;
+justify-content:center;
+}
+
+.popupBox{
+background:#111;
+padding:25px;
+border-radius:15px;
+box-shadow:0 0 30px cyan;
+width:320px;
+}
+
+.popupBox input, select{
+display:block;
+margin:10px auto;
+padding:10px;
+font-size:16px;
+border-radius:8px;
+border:none;
+width:90%;
+}
+
+.popupButtons button{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+}
+
+.deleteBtn{
+background:red;
+color:white;
+}
+
+/* SAVE UI */
+.floppy{
+position:fixed;
+bottom:20px;
+right:20px;
+font-size:28px;
+cursor:pointer;
+background:#111;
+padding:10px;
+border-radius:10px;
+box-shadow:0 0 15px cyan;
+}
+
+.saveMenu{
+position:fixed;
+bottom:70px;
+right:20px;
+background:#111;
+padding:10px;
+border-radius:10px;
+display:none;
+flex-direction:column;
+gap:10px;
+box-shadow:0 0 20px cyan;
+}
+
+.saveMenu button{
+padding:10px;
+border:none;
+background:cyan;
+border-radius:8px;
+cursor:pointer;
+}

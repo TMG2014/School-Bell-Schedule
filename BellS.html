@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bell Schedule</title>
+<link rel="stylesheet" href="BStyle.css">
+</head>
+
+<body>
+
+<h1 class="title">Bell Schedule</h1>
+
+<div class="clock" id="clock">00:00:00</div>
+
+<button class="addButton" onclick="openMenu()">+</button>
+
+<div id="schedule" class="schedule"></div>
+
+<!-- SAVE MENU -->
+<div class="saveMenu" id="saveMenu">
+<button onclick="exportSchedule()">Export Current Schedule</button>
+<input type="file" id="importFile" onchange="importSchedule(event)">
+</div>
+
+<div class="floppy" onclick="toggleSaveMenu()">💾</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+<div class="popupBox">
+
+<h2>Add / Edit Event</h2>
+
+<select id="modeSelect" onchange="updateMode()">
+<option value="bell">Bell</option>
+<option value="class">Class</option>
+</select>
+
+<input id="bellName" placeholder="Name">
+
+<select id="soundType">
+<option value="bell">Bell</option>
+<option value="warning">Warning</option>
+</select>
+
+<div id="bellMode">
+<input type="time" id="bellTime">
+</div>
+
+<div id="classMode" style="display:none">
+<label>Start</label>
+<input type="time" id="startTime">
+
+<label>End</label>
+<input type="time" id="endTime">
+</div>
+
+<div class="popupButtons">
+<button onclick="saveBell()">Save</button>
+<button onclick="deleteBell()" class="deleteBtn">Delete</button>
+<button onclick="closeMenu()">Cancel</button>
+</div>
+
+</div>
+</div>
+
+<audio id="bellSound" src="Bell.mp3"></audio>
+<audio id="warningSound" src="WBell.mp3"></audio>
+
+<script src="BScript.js"></script>
+
+</body>
+</html>
